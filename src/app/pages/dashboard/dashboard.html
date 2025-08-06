@@ -1,0 +1,14 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Welcome, {{ nid }}</a>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <h2>Welcome , {{ nid }}</h2>
+  <ul>
+    <li *ngFor="let link of navLinks">
+      <a [href]="link.url" target="_blank">{{ link.label }}</a>
+    </li>
+  </ul>
+</div>

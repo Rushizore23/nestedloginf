@@ -1,0 +1,45 @@
+<section class="vh-100" style="background-color: #508bfc;">
+  <div class="container py-5 h-100">
+    <div class="row d-flex justify-content-center align-items-center h-100">
+      <div class="col-12 col-md-8 col-lg-6 col-xl-5">
+        <div class="card shadow-2-strong" style="border-radius: 1rem;">
+          <div class="card-body p-5 text-center">
+
+            <h3 class="mb-5">Sign in</h3>
+
+            <div data-mdb-input-init class="form-outline mb-4">
+                 <label class="form-label" for="typeNidX-2">NID</label>
+              <input name="nid" type="nid" [(ngModel)] = "userLogin.nid"  id="typeNidX-2" class="form-control form-control-lg" />
+             
+            </div>
+
+            <div data-mdb-input-init class="form-outline mb-4">
+                <label class="form-label" for="typePasswordX-2">Password</label>
+              <input name="password" type="password" [(ngModel)] = "userLogin.password" id="typePasswordX-2" class="form-control form-control-lg" />
+              
+            </div>
+
+          <div>
+              <p class="form-label"><a class="typePasswordX-2">Forgot password?</a></p>
+          </div>
+
+          <div>
+            <button 
+              class="btn btn-primary btn-lg btn-block" 
+              (click)="onLogin()" 
+              [disabled]="!userLogin.nid || !userLogin.password"
+              type="button">
+              Login
+            </button>
+
+
+            </div>
+
+            <hr class="my-4">
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
